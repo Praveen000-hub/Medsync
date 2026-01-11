@@ -1,0 +1,18 @@
+/* Color variables for MedSync design system */
+
+:root {
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-secondary: #6b7280;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f9fafb;
+  --color-text: #111827;
+  --color-text-muted: #6b7280;
+  
+  --color-border: #e5e7eb;
+  --color-border-focus: #2563eb;
+}
